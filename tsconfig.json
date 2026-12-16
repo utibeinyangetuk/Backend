@@ -1,0 +1,23 @@
+{
+	// Visit https://aka.ms/tsconfig to read more about this file
+	"compilerOptions": {
+		"rootDir": ".",
+		"outDir": "./dist",
+
+		// Environment Settings
+		"module": "commonjs",
+		"target": "es2022",
+		"moduleResolution": "node",
+		"ignoreDeprecations": "6.0",
+		"lib": ["esnext"],
+		"types": ["node"],
+		"strict": true,
+		// "jsx": "react-jsx",
+		"verbatimModuleSyntax": false,
+		"noUncheckedSideEffectImports": true,
+		"skipLibCheck": true,
+		"esModuleInterop": true
+	},
+	"include": ["index.ts", "routes/**/*.ts", "database/**/*.ts", "structure/**/*.ts"],
+	"exclude": ["node_modules", "dist"]
+}
